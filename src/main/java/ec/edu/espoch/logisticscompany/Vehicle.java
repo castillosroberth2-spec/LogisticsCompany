@@ -17,11 +17,11 @@ public class Vehicle {
     }
 
     public void startVehicle() {
-        System.out.println("Vehiculo " + licensePlate + " encendido.");
+        
     }
 
     public void stopVehicle() {
-        System.out.println("Vehiculo " + licensePlate + " apagado.");
+       
     }
 
     public String assignDriver() {

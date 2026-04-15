@@ -21,11 +21,10 @@ public class Drive {
     }
 
     public void startRoute() {
-        System.out.println("Ruta iniciada por: " + firstName + " " + lastName);
+ 
     }
 
     public void endRoute() {
-        System.out.println("Ruta finalizada por: " + firstName + " " + lastName);
     }
 
     public String getDriverInfo() {

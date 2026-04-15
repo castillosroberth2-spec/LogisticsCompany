@@ -16,12 +16,10 @@ public class Route {
 
     public void startRoute() {
 
-        System.out.println("Ruta iniciada el " + date);
     }
 
     public void endRoute() {
-
-        System.out.println("Ruta finalizada. Distancia: " + distanceTraveled + " km");
+        
     }
 
     public String getRoute() {
